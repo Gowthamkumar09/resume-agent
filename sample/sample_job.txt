@@ -1,0 +1,12 @@
+Junior Python Developer (AI/ML) - Example Corp, Hyderabad (Hybrid)
+
+Responsibilities:
+- Build and maintain REST APIs using FastAPI
+- Integrate LLM APIs (Gemini/OpenAI) into internal tools
+- Write clean, tested Python code and collaborate with the data team
+
+Requirements:
+- Strong Python fundamentals; experience with FastAPI or Flask
+- Familiarity with REST APIs, Git and basic SQL
+- Interest in LLMs, RAG and prompt engineering
+- Good communication skills

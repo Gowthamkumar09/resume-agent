@@ -1,0 +1,5 @@
+PyMuPDF>=1.24
+python-docx>=1.1
+python-dotenv>=1.0
+crewai>=0.100
+crewai-tools>=0.30

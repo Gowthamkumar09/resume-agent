@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Personal data & generated files
+outputs/*
+!outputs/.gitkeep
+resume.pdf
+resume.docx
+my_resume.*
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
