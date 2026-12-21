@@ -1,3 +1,5 @@
+> ⚠️ **Old version — no longer maintained.** The current version is **[ApplyPilot](https://github.com/Gowthamkumar09/ApplyPilot)**. This repo is kept for history only.
+
 # Resume Agent
 
 A multi-agent system built with [CrewAI](https://www.crewai.com/) that improves your resume, finds matching jobs, and then prepares a full application kit for the job you choose.
